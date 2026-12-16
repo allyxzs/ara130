@@ -1,0 +1,18 @@
+{
+  "dataInicio": "2026-12-14",
+  "blocos": [
+    { "dia": "seg", "materia": "Matemática", "inicio": "19:00", "duracaoMin": 60 },
+    { "dia": "seg", "materia": "Inglês", "inicio": "20:15", "duracaoMin": 45 },
+    { "dia": "ter", "materia": "História", "inicio": "19:00", "duracaoMin": 50 },
+    { "dia": "qua", "materia": "Matemática", "inicio": "19:00", "duracaoMin": 60 },
+    { "dia": "qua", "materia": "Programação", "inicio": "20:15", "duracaoMin": 75 },
+    { "dia": "qui", "materia": "Inglês", "inicio": "19:00", "duracaoMin": 45 },
+    { "dia": "sex", "materia": "Programação", "inicio": "19:00", "duracaoMin": 90 },
+    { "dia": "sab", "materia": "Revisão geral", "inicio": "10:00", "duracaoMin": 60 }
+  ],
+  "registros": ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23",
+                "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02",
+                "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09",
+                "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-14",
+                "2026-12-15", "2026-12-16"]
+}
